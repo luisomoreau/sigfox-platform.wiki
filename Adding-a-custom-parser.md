@@ -17,10 +17,10 @@ This has to be an **array of objects**. Each object has to follow this structure
 
 ```javascript
 var obj = {};
-obj.key = //(string) a key;
-obj.value = //(any) a value;
-obj.type = //(string) a type (string, number, boolean)
-obj.unit = //(string) a unit or none ('°C', '%', '')
+obj.key = ; //(string) a key
+obj.value = ; //(any) a value
+obj.type = ; //(string) a type (string, number, boolean)
+obj.unit = ; //(string) a unit or none ('°C', '%', '')
 ```
 
 If the payload cointains geolocation you have to store a special object with the 'geoloc' key. Below is an example for GPS coordinates:
