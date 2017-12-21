@@ -1,1 +1,1 @@
-Welcome to the sigfox-platform wiki!
+Welcome to the Sigfox Platform wiki!
