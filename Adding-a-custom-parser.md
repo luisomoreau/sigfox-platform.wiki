@@ -66,3 +66,16 @@ parsedData.push(obj);
 //console.log(parsedData);
 return parsedData;
 ```
+
+Returns:
+If the hexadecimal payload is '11'.
+```javascript
+[
+  {
+    "key": "temperature",
+    "value": 17,
+    "type": "number",
+    "unit": "°C"
+  }
+]
+```
