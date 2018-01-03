@@ -48,12 +48,12 @@ parsedData.push(obj);
 ### Example
 ```javascript
 var payload,
-temperature,
-parsedData = [],
-obj = {};
+  temperature,
+  parsedData = [],
+  obj = {};
 
-// If byte #1 of the payload is temperature
-var temperature = parseInt(payload.slice(0, 2), 2);
+// If byte #1 of the payload is temperature (hex to decimal)
+temperature = parseInt(payload.slice(0, 2), 16);
 
 // Store objects in parsedData array
 obj = {};
