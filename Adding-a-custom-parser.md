@@ -68,6 +68,7 @@ return parsedData;
 ```
 
 Returns:
+
 If the hexadecimal payload is '11'.
 ```javascript
 [
