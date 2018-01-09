@@ -19,11 +19,11 @@ If you are not familiar with Heroku, just create an account an follow the proced
 
 1. **Create a new app:**
 
-![create app](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/deploy-1.png)
+![create app](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/deploy-1.png)
 
 2. **Build & deploy app:**
 
-![build app](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/deploy-2.png)
+![build app](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/deploy-2.png)
 
 3. **(Optional) Link the application with a MongoDB MLab database (Free):**
 
@@ -33,40 +33,40 @@ If you are not familiar with Heroku, just create an account an follow the proced
 
 * Create a new MongoDB Deployments:
 
-![mlab-select-service](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-select-service.png)
+![mlab-select-service](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-select-service.png)
 
 * Select your plan:
 
-![mlab-select-plan](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-select-plan.png)
+![mlab-select-plan](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-select-plan.png)
 
 * Select your region:
 
-![mlab-select-region](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-select-region.png)
+![mlab-select-region](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-select-region.png)
 
 * Create database:
 
-![mlab-create-db](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-create-db.png)
+![mlab-create-db](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-create-db.png)
 
 * Validate:
 
-![mlab-validate](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-validate.png)
+![mlab-validate](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-validate.png)
 
 * Create database user:
 
-![mlab-create-user](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-create-user.png)
+![mlab-create-user](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-create-user.png)
 
 * Copy your MongoDB URI :
 
-![mlab-view-user](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/mlab-view-user.png)
+![mlab-view-user](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/mlab-view-user.png)
 
 * Go back to your Heroku Dashboard and go to the Settings tab:
 
-![heroku-show-env-variables](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/heroku-show-env-variables.png)
+![heroku-show-env-variables](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/heroku-show-env-variables.png)
 
 * Click on Reveal Config Vars and add your MongoDB URI:
 
-![heroku-add-MONGODB_URI](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/heroku-add-MONGODB_URI.png)
+![heroku-add-MONGODB_URI](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/heroku-add-MONGODB_URI.png)
 
 * Restart all dynos:
 
-![heroku-restart-dynos](https://github.com/luisomoreau/sigfox-platform/tree/master/doc/img/heroku-restart-dynos.png)
+![heroku-restart-dynos](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/heroku-restart-dynos.png)
