@@ -1,6 +1,6 @@
 **Let's focus on how to add your new parser in order to decode custom payloads.**
 
-You must respect a particular nomenclature such as the payload variable name, the geolocation structure _(if any)_ and the result of the function you will write.
+You must respect a particular ontology such as the payload variable name, the geolocation structure _(if any)_ and the result of the function you will write.
 
 ### 1. The payload variable name: `var payload`
 
@@ -17,20 +17,15 @@ This has to be an **array of objects**. Each object has to follow this structure
 
 ```javascript
 var obj = {};
-obj.key = ; //(string) a key
+obj.key = ; //(string) a key name
 obj.value = ; //(any) a value
 obj.type = ; //(string) a type (string, number, boolean)
 obj.unit = ; //(string) a unit or none ('°C', '%', '')
 ```
 
-If the payload cointains geolocation you have to store a special object with the 'geoloc' key. Below is an example for GPS coordinates:
+If the payload cointains GPS coordinates you have to respecting the following naming for latitude and longitude keys:
 
 ```javascript
-obj.key = 'geoloc';
-obj.value = 'GPS';
-obj.type = 'string';
-obj.unit = '';
-parsedData.push(obj);
 obj = {};
 obj.key = 'lat';
 obj.value = 48.858093;
